@@ -1,0 +1,11 @@
+{
+  "dependencies": [
+    "langgraph",
+    "langchain-openai",
+    "./app"
+  ],
+  "graphs": {
+    "agent": "./app/agent.py:graph"
+  },
+  "env": "./.env"
+}
